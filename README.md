@@ -85,7 +85,7 @@ This project reflects my ability to take a messy, realistic dataset and turn it 
 
 ### Entity Relationship Diagram (ERD)
 
-[ERD](link_to_your_erd_image)
+[ERD](ERD.png.png)
 
 ---
 
