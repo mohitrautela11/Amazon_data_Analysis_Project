@@ -44,7 +44,7 @@ Before analysis, the raw data needed cleanup:
 3. Shipping delays and inconsistent delivery times across providers
 4. High customer acquisition cost paired with weak retention
    
-"Full list of Problem statements:[Business_Problems](Business_Problems_Questions.sql)"
+   Full list of Problem statements:[Business_Problems](Business_Problems_Questions.sql)
 
 ---
 
@@ -55,6 +55,7 @@ Before analysis, the raw data needed cleanup:
 - **Shipping analysis**: compared delivery providers to identify where delays were concentrated
 - **Customer segmentation**: ran an RFM analysis to identify at risk customers and target them for retention campaigns
 
+   Full Solution queries: [Solutions](Query.sql)
 ---
 
 ## Objectives
