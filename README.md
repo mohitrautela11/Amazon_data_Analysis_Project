@@ -16,7 +16,7 @@ An ERD diagram is included to show how the tables connect.
 
 ### Schema Structure
 
-The database has 8 tables: [`customers`](category.csv), `sellers`, `products`, `orders`, `order_items`, `inventory`, `payments`, and `shippings`.
+The database has 8 tables: [`customers`](customers.csv), [`sellers`](sellers.csv), [`products`](products.csv), [`orders`](orders.csv), [`order_items`](order_items.csv), [`inventory`](inventory.csv), [`payments`](payments.csv), and [`shippings`](shipping.csv).
 
 Each table uses primary keys and foreign key constraints to maintain integrity, along with indexing to keep queries fast on a dataset this size.
 
