@@ -8,8 +8,6 @@ This project analyzes a simulated Amazon style e-commerce dataset with over 20,0
 
 The work includes designing a normalized schema, cleaning messy data, and writing complex queries to solve operational problems that an e-commerce business would actually face.
 
-An ERD diagram is included to show how the tables connect.
-
 ---
 
 ## Database Setup & Design
