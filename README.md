@@ -43,6 +43,7 @@ Before analysis, the raw data needed cleanup:
 2. Certain product categories had unusually high return rates
 3. Shipping delays and inconsistent delivery times across providers
 4. High customer acquisition cost paired with weak retention
+"Full list of Problem statements:[Business_Problems](Business_Problems_Questions.sql)"
 
 ---
 
