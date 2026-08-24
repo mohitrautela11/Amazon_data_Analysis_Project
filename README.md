@@ -44,7 +44,7 @@ Before analysis, the raw data needed cleanup:
 3. Shipping delays and inconsistent delivery times across providers
 4. High customer acquisition cost paired with weak retention
    
-   Full list of Problem statements:[Business_Problems](Business_Problems_Questions.sql)
+   Full list of Problem statements: [Business_Problems](Business_Problems_Questions.sql)
 
 ---
 
