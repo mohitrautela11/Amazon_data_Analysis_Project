@@ -35,6 +35,8 @@ Before analysis, the raw data needed cleanup:
 - Standardized null payment statuses to "Pending"
 - Left null return dates untouched, since not every shipment gets returned
 
+  Data Cleaning queries: [EDA](EDA.sql)
+
 ---
 
 ## Business Problems Identified
